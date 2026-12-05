@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000/process";
+const API_URL = "https://buddyletsstudy-1.onrender.com";
 
 const form = document.getElementById("studyForm");
 const fileInput = document.getElementById("material");
