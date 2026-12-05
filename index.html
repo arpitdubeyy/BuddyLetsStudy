@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BuddyLetsStudy - Your Learning Mate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+
+    
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+    <img src="./logo.png" alt="BuddyLetsStudy Logo">
+    <span>BuddyLets<span>Study.</span></span>
+</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#workspace">Workspace</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<main>
+
+  
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+            <span class="tag">YOUR PERSONAL STUDY ASSISTANT</span>
+
+            <h1>Learn smarter.<br><span>Not harder.</span></h1>
+
+            <p>
+                Turn your college notes, presentations and study
+                materials into simple summaries, important points,
+                visual flowcharts and interactive quizzes.
+            </p>
+
+            <a href="#workspace" class="primary-btn">
+                Get Started →
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            
+
+            <h2>One document.<br>Four ways to learn.</h2>
+
+            <p>Study according to your learning preference.</p>
+
+            <div class="visual-line"></div>
+
+            <div class="visual-features">
+                <span>✎ Summaries</span>
+                <span>✦ Key Points</span>
+                <span>⌘ Flowcharts</span>
+                <span>✓ Quizzes</span>
+            </div>
+        </div>
+
+    </section>
+
+
+   
+    <section class="workspace" id="workspace">
+
+        <div class="section-heading">
+            <span class="tag">STUDY WORKSPACE</span>
+            <h2>Let's get started.</h2>
+            <p>Upload your material and choose what you need.</p>
+        </div>
+
+        <div class="workspace-card">
+
+            <form id="studyForm">
+
+                
+                <div class="form-group">
+
+                    <label class="field-title">
+                        01. Upload your study material
+                    </label>
+
+                    <label for="material" class="upload-area">
+
+                        <div class="upload-icon">↑</div>
+
+                        <h3 id="fileName">Drop your file here</h3>
+
+                        <p>or click to browse your device</p>
+
+                        <small>PDF, PPT, PPTX or DOCX</small>
+
+                        <input
+                            type="file"
+                            id="material"
+                            accept=".pdf,.ppt,.pptx,.docx"
+                            required
+                        >
+
+                    </label>
+                </div>
+
+
+                
+                <div class="form-group">
+
+                    <label class="field-title">
+                        02. What would you like to generate?
+                    </label>
+
+                    <div class="mode-grid">
+
+                        <label class="mode-option">
+                            <input type="radio"
+                                   name="mode"
+                                   value="summary"
+                                   required>
+
+                            <div class="mode-card">
+                                <span class="mode-icon">📄</span>
+                                <h3>Simple Summary</h3>
+                                <p>Get an easy-to-understand explanation.</p>
+                            </div>
+                        </label>
+
+
+                        <label class="mode-option">
+                            <input type="radio"
+                                   name="mode"
+                                   value="keypoints">
+
+                            <div class="mode-card">
+                                <span class="mode-icon">📌</span>
+                                <h3>Important Key Points</h3>
+                                <p>Extract the most important concepts.</p>
+                            </div>
+                        </label>
+
+
+                        <label class="mode-option">
+                            <input type="radio"
+                                   name="mode"
+                                   value="flowchart">
+
+                            <div class="mode-card">
+                                <span class="mode-icon">🔀</span>
+                                <h3>Visual Flowchart</h3>
+                                <p>Understand concepts through diagrams.</p>
+                            </div>
+                        </label>
+
+
+                        <label class="mode-option">
+                            <input type="radio"
+                                   name="mode"
+                                   value="quiz">
+
+                            <div class="mode-card">
+                                <span class="mode-icon">🧠</span>
+                                <h3>Quiz Practice</h3>
+                                <p>Test yourself with questions from your notes.</p>
+                            </div>
+                        </label>
+
+                    </div>
+                </div>
+
+
+               
+                <button type="submit"
+                        id="generateBtn"
+                        class="primary-btn generate-btn">
+                    Generate →
+                </button>
+
+                <p id="status" class="status"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <section class="output-section" id="outputSection" hidden>
+
+        <div class="section-heading">
+            <span class="tag">YOUR GENERATED CONTENT</span>
+
+            <h2 id="outputTitle">
+                Your study material is ready.
+            </h2>
+
+            <p id="outputDescription"></p>
+        </div>
+
+        <div class="output-card">
+            <div id="outputContent"></div>
+        </div>
+
+    </section>
+
+
+  
+    <section class="about" id="about">
+
+        <span class="tag">ABOUT BUDDYLETSSTUDY</span>
+
+        <h2>Make every study session count.</h2>
+
+        <p>
+            BuddyLetsStudy helps students learn from their own study
+            materials through simplified content, visual learning
+            and interactive practice.
+        </p>
+
+    </section>
+
+</main>
+
+
+
+<footer class="site-footer">
+
+    <div class="footer-brand">
+    <a href="#home" class="footer-logo">
+        <img src="./logo.png" alt="BuddyLetsStudy Logo">
+        
+    </a>
+</div>
+
+    <div class="footer-center">
+        <span>© 2026 BuddyLetsStudy</span>
+        <span class="footer-divider">|</span>
+        <span>Made for smarter learning.</span>
+    </div>
+
+    <div class="footer-social">
+        <a href="https://github.com/arpitdubeyy"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Visit BuddyLetsStudy GitHub profile"
+           title="GitHub">
+
+            <i class="fab fa-github"></i>
+
+        </a>
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
