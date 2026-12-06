@@ -1,5 +1,5 @@
 
-const API_URL = "https://buddyletsstudy-1.onrender.com";
+const API_URL = "https://buddyletsstudy-1.onrender.com/process";
 
 const form = document.getElementById("studyForm");
 const fileInput = document.getElementById("material");
